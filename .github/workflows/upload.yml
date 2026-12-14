@@ -1,53 +1,57 @@
-name: Auto Upload Pet Short
+name: Daily Cat and Dog Illusion Video
+
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 12:00 UTC = 7 AM New York = 5 PM Pakistan; video goes live at 3 PM New York
+  workflow_dispatch:
+    inputs:
+      test_mode:
+        description: "Quick test (2 chapters, private, not scheduled)"
+        type: choice
+        default: "true"
+        options:
+          - "true"
+          - "false"
 
 permissions:
   contents: write
 
-on:
-  schedule:
-    - cron: "0 16 * * *"
-    - cron: "0 22 * * *"
-  workflow_dispatch:
+concurrency:
+  group: daily-video
+  cancel-in-progress: false
 
 jobs:
-  upload:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
-      - name: Checkout repo
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
 
-      - name: Install ImageMagick (needed for text captions)
-        run: sudo apt-get update && sudo apt-get install -y imagemagick
-
-      - name: Fix ImageMagick security policy (allows text/caption rendering)
+      - name: Install ffmpeg and fonts
         run: |
-          sudo sed -i 's/rights="none" pattern="@\*"/rights="read|write" pattern="@*"/' /etc/ImageMagick-6/policy.xml || true
-          sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' /etc/ImageMagick-6/policy.xml || true
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
 
-      - name: Install dependencies
+      - name: Install Python packages
         run: pip install -r requirements.txt
 
-      - name: Restore YouTube credentials
-        run: |
-          echo "${{ secrets.YT_CREDENTIALS_JSON }}" | base64 -d > credentials.json
-          echo "${{ secrets.YT_TOKEN_JSON }}" | base64 -d > token.json
-
-      - name: Run automation script
+      - name: Make video and upload
         env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+          TEST_MODE: ${{ github.event.inputs.test_mode == 'true' && '1' || '0' }}
         run: python main.py
 
-      - name: Commit updated facts database and used clips tracking
+      - name: Save history
+        if: success()
         run: |
-          git config user.name "github-actions"
+          git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add facts_database.json used_clips.json
-          git commit -m "Update tracking [skip ci]" || echo "Nothing to commit"
-          git checkout -- credentials.json token.json || true
-          git pull --rebase origin main
-          git push
+          git add history.json || true
+          git diff --cached --quiet || (git commit -m "Update history [skip ci]" && git push)
