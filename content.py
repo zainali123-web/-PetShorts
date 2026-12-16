@@ -140,11 +140,11 @@ ILLUSIONS = {
 
 # ---------------------------------------------------------------- narration banks
 INTROS = [
-    "Your eyes are about to lie to you. In this video, you will try {n} optical illusions starring cats and dogs, with fun facts about our furry friends between every round. Keep a tally of your answers, because the very first one is trickier than it looks. Let's begin!",
-    "Do you trust your eyes? You should not, at least not for the next half hour. Get ready for {n} optical illusions with cute cats and dogs, plus amazing animal facts. If you enjoy brain teasers, consider subscribing, and let's get started!",
-    "Can you beat your own brain? Today you will face {n} illusions, each followed by a surprising cat or dog fact. Think carefully before every answer, because your eyes will try to fool you. Ready? Here we go!",
-    "Welcome! You are about to test your eyes with {n} optical illusions, and meet some adorable cats and dogs along the way. Some illusions are easy, some are very sneaky. Make your guess before each answer, and see how many you get right!",
-    "Here is a challenge for you. {n} rounds of optical illusions, mixed with fascinating facts about cats and dogs. Do not scroll ahead to the answers, because guessing is half the fun. Let's see how good your eyes really are!",
+    "Do you really trust your eyes? Let's find out. {n} optical illusions, cute cats and dogs, and one rule: guess before every answer. Here is your first challenge, right now!",
+    "Your brain is about to be tricked, and you will only find out after the answer. {n} illusions with cats and dogs are coming up. Ready? Guess first, then listen. Let's go!",
+    "Can your eyes beat these {n} illusions? Every round has a cat or dog twist, and the answers might surprise you. Guess before the reveal, and tell me your score in the comments. First one, starting now!",
+    "Stop scrolling for a moment, because your eyes are about to be tested. {n} optical illusions, with fun cat and dog facts in between. Make your guess every time. Starting right now!",
+    "Quick challenge: look at the screen, and trust nothing you see. {n} illusions with cats and dogs, one round after another. Guess first, then check the answer. Let's go!",
 ]
 LEADS = ["Illusion number {n}.", "Here comes number {n}.", "Okay, illusion number {n}.", "Let's try number {n}.", "Number {n} is next.", "Ready for number {n}?"]
 COUNT_LEADS = ["Think about it.", "Take a moment to decide.", "Make your guess.", "Choose your answer now."]
@@ -186,3 +186,11 @@ HASHTAGS = "#OpticalIllusion #Cats #Dogs"
 
 CAT_QUERIES = ["cat", "kitten", "cat playing", "cat portrait", "cute cat", "cat sitting", "kitten playing", "cat close up"]
 DOG_QUERIES = ["dog", "puppy", "dog running", "dog portrait", "cute dog", "puppy playing", "dog sitting", "dog close up"]
+
+NEXT_UP = ["Coming up next: {c}", "Next challenge: {c}", "Here is the next one: {c}", "Get ready for the next round: {c}"]
+NEXT_FINAL = "Next is the final illusion. {c}"
+ENGAGE = [
+    "How many have you got right so far? Tell me in the comments.",
+    "Be honest, did that one fool you? Write yes or no in the comments.",
+    "Keep your score going, and share it in the comments at the end.",
+]

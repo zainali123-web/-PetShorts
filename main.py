@@ -98,11 +98,12 @@ class Pick:
         return self.left[k].pop()
 
 
-def make_chapter(rng, n, kind, fact, pick):
+def make_chapter(rng, n, kind, fact, pick, final=False):
     ill = C.ILLUSIONS[kind]
     params = I.new_params(kind, rng)
     fill = {k: params.get(k, "") for k in ("count", "pos")}
-    q = f"{pick('leads', C.LEADS).format(n=n)} {pick(kind + 'q', ill['q'])} {pick('cl', C.COUNT_LEADS)}"
+    lead = "This is the final illusion." if final else pick('leads', C.LEADS).format(n=n)
+    q = f"{lead} {pick(kind + 'q', ill['q'])} {pick('cl', C.COUNT_LEADS)}"
     a = f"{pick('rev', C.REVEALS)} {pick(kind + 'a', ill['a']).format(**fill)} {pick(kind + 'e', ill['e'])}"
     fact_txt = f"{pick('fl' + fact['s'], C.FACT_LEADS[fact['s']])} {fact['x']}"
     return {"n": n, "kind": kind, "params": params, "q": q, "a": a, "fact_id": fact["id"], "subject": fact["s"],
@@ -116,13 +117,17 @@ def build_script(rng, hist):
         facts = pick_facts(rng, hist, n)
         kinds = pick_kinds(rng, len(facts))
         pick = Pick(rng)
-        chapters = [make_chapter(rng, i + 1, k, f, pick) for i, (k, f) in enumerate(zip(kinds, facts))]
+        chapters = [make_chapter(rng, i + 1, k, f, pick, final=(i == len(facts) - 1)) for i, (k, f) in enumerate(zip(kinds, facts))]
         for i, ch in enumerate(chapters):
             ch["remind"] = (i + 1) % 4 == 3 and i + 1 < len(chapters)
             if ch["remind"]:
                 ch["fact"] += " " + pick("rem", C.REMINDERS)
+            if i + 1 == len(chapters) // 2 + 1:
+                ch["fact"] += " " + pick("eng", C.ENGAGE)
             if i < len(chapters) - 1:
-                ch["fact"] += " " + ch["transition"]
+                nxt = chapters[i + 1]["card"]
+                tpl = C.NEXT_FINAL if i == len(chapters) - 2 else pick("next", C.NEXT_UP)
+                ch["fact"] += " " + tpl.format(c=nxt)
         script = {"chapters": chapters, "intro": rng.choice(C.INTROS).format(n=len(chapters)),
                   "outro": rng.choice(C.OUTROS)}
         if TEST or R.estimate_seconds(script) >= MIN_SECONDS or n >= 30 or len(chapters) < n:
