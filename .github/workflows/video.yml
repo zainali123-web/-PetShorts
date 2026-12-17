@@ -44,10 +44,10 @@ jobs:
           TEST_MODE: ${{ github.event.inputs.test_mode == 'true' && '1' || '0' }}
         run: python main.py
 
-      - name: Save history
+      - name: Save history and facts
         if: success()
         run: |
           git config user.name "actions-user"
           git config user.email "actions@github.com"
-          git add history.json || true
+          git add history.json facts_online.json || true
           git diff --cached --quiet || (git commit -m "Update history [skip ci]" && git push)
