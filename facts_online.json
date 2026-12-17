@@ -59,7 +59,67 @@
   "cat|Toyger",
   "cat|Turkish Angora",
   "cat|Turkish Van",
-  "dog|Affenpinscher"
+  "dog|Affenpinscher",
+  "dog|Afghan Hound",
+  "dog|Airedale Terrier",
+  "dog|Akita (dog)",
+  "dog|Alaskan Malamute",
+  "dog|American Eskimo Dog",
+  "dog|American Staffordshire Terrier",
+  "dog|Anatolian Shepherd Dog",
+  "dog|Australian Cattle Dog",
+  "dog|Australian Shepherd",
+  "dog|Azawakh",
+  "dog|Basenji",
+  "dog|Basset Hound",
+  "dog|Beagle",
+  "dog|Bearded Collie",
+  "dog|Belgian Malinois",
+  "dog|Bernese Mountain Dog",
+  "dog|Bichon Frise",
+  "dog|Bloodhound",
+  "dog|Border Collie",
+  "dog|Border Terrier",
+  "dog|Borzoi",
+  "dog|Boston Terrier",
+  "dog|Boxer (dog)",
+  "dog|Brittany (dog)",
+  "dog|Brussels Griffon",
+  "dog|Bull Terrier",
+  "dog|Bulldog",
+  "dog|Bullmastiff",
+  "dog|Cairn Terrier",
+  "dog|Canaan Dog",
+  "dog|Cane Corso",
+  "dog|Cardigan Welsh Corgi",
+  "dog|Carolina Dog",
+  "dog|Cavalier King Charles Spaniel",
+  "dog|Chesapeake Bay Retriever",
+  "dog|Chihuahua (dog)",
+  "dog|Chinese Crested Dog",
+  "dog|Chow Chow",
+  "dog|Cocker Spaniel",
+  "dog|Collie",
+  "dog|Dachshund",
+  "dog|Dalmatian (dog)",
+  "dog|Doberman Pinscher",
+  "dog|Dogo Argentino",
+  "dog|English Setter",
+  "dog|English Springer Spaniel",
+  "dog|Finnish Spitz",
+  "dog|French Bulldog",
+  "dog|German Shepherd",
+  "dog|German Shorthaired Pointer",
+  "dog|Giant Schnauzer",
+  "dog|Golden Retriever",
+  "dog|Gordon Setter",
+  "dog|Great Dane",
+  "dog|Great Pyrenees",
+  "dog|Greyhound",
+  "dog|Havanese dog",
+  "dog|Ibizan Hound",
+  "dog|Icelandic Sheepdog",
+  "dog|Irish Setter"
  ],
  "facts": [
   {
@@ -396,6 +456,342 @@
    "s": "dog",
    "t": "Meet the Affenpinscher",
    "x": "The Affenpinscher is a German breed of small toy dog of Pinscher type. It was formerly kept as a farm or stable dog to catch mice and rats; in the twenty-first century it is commonly kept as a companion animal.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Afghan Hound",
+   "x": "The Afghan Hound is a hound distinguished by its thick, fine, silky coat, and a tail with a ring curl at the end. The breed originates in the cold mountains of Afghanistan where it has been bred for speed and game hunting.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Airedale Terrier",
+   "x": "The Airedale Terrier, also called Bingley Terrier and Waterside Terrier, is a dog breed of the terrier type that originated in the valley of the River Aire, in the West Riding of Yorkshire, England. It is traditionally called the \"King of Terriers\" because it is the largest of the terrier breeds.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Akita",
+   "x": "The Akita Inu is a Japanese working dog breed of large size. The breed traces its roots to the Matagi Inu, a chūgata ken historically used by the Matagi—traditional hunters of the Tōhoku region—for tracking and subduing large game such as tsukinowaguma, inoshishi and kamoshika in snow-covered mountain terrain.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Alaskan Malamute",
+   "x": "The Alaskan Malamute is a large spitz-type breed of dog that was originally bred for its strength and endurance to haul heavy freight as a sled dog. It is similar to other arctic breeds such as the husky, the Greenland Dog, Canadian Eskimo Dog, the Siberian Husky, and the Samoyed.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the American Eskimo Dog",
+   "x": "The American Eskimo Dog is a breed of companion dog, originating in Germany. The American Eskimo Dog is a member of the Spitz family. In addition to serving as a watchdog and companion, the American Eskimo Dog also achieved a high degree of popularity in the United States in the 1930s and 1940s as a circus performer.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the American Staffordshire Terrier",
+   "x": "The American Staffordshire Terrier, also known as the AmStaff, is a medium-sized, short-coated American dog breed recognized by the American Kennel Club, but not the United Kennel Club, which instead allows American Staffordshire Terriers to be registered under the American Pit Bull Terrier breed.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Anatolian Shepherd Dog",
+   "x": "The Kangal Shepherd Dog or Turkish Kangal is a traditional Turkish breed of large livestock guardian dog. The breed name derives from that of the town and district of Kangal in Sivas Province, the easternmost province of the Central Anatolia Region in central Turkey.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Australian Cattle Dog",
+   "x": "The Australian Cattle Dog, or simply Cattle Dog, is a breed of herding dog developed in Australia for droving cattle over long distances across rough terrain. This breed is a medium-sized, short-coated dog that occurs in two main colour forms.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Australian Shepherd",
+   "x": "The Australian Shepherd, also known as the Aussie, is a breed of herding dog from the United States. Despite the name, the breed was developed in California in the 19th century.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Azawakh",
+   "x": "The Azawakh is a breed of dog from West Africa. With ancient origins, it is raised throughout the Sahelian zone of Mali, Niger, and Burkina Faso. This region includes the Azawagh Valley for which the breed is named.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Basenji",
+   "x": "The Basenji is a breed of hunting dog created from stock that originated in Central Africa, including in the Republic of the Congo and other adjacent tropical African countries. The Fédération Cynologique Internationale places it in the Spitz and \"primitive types\" categories, while the American Kennel Club classifies it as a hound.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Basset Hound",
+   "x": "The Basset Hound is a short-legged breed of scent hound. The Basset Hound was developed in Great Britain from several now-extinct strains of French basset breeds. It was bred primarily for hunting rabbit and hare on foot, moving slowly enough that horses were not required.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Beagle",
+   "x": "The Beagle is a British breed of scent hound, similar in appearance to the much larger foxhound. It was bred primarily for hunting rabbit or hare, known as beagling. Its sense of smell and tracking instincts make it suitable for use as a detection dog for prohibited agricultural imports and foodstuffs in quarantine.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bearded Collie",
+   "x": "The Bearded Collie, also called Beardie, Highland Collie, or Hairy Mountain Dog is a British breed of herding dog of the collie type originating in Scotland. It was formerly used primarily by Scottish shepherds, but now commonly kept as a family companion.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Belgian Malinois",
+   "x": "The Belgian Shepherd, also known as the Belgian Sheepdog or the Chien de Berger Belge, is a Belgian breed of herding dog of medium size. It is bred in four distinct varieties based on coat type and colour: the long-haired black Groenendael; the rough-haired fawn Laekenois; the short-haired fawn Malinois, and the long-haired fawn Tervueren.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bichon Frise",
+   "x": "The Bichon Frisé or Bichon à Poil Frisé is a Franco-Belgian breed of small toy dog of bichon type. It was recognised by the Société Centrale Canine in 1933 and by the Fédération Cynologique Internationale in 1959.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bloodhound",
+   "x": "The bloodhound is a large scent hound, originally bred for hunting deer, wild boar, rabbits, and since the Middle Ages, for tracking people.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Border Collie",
+   "x": "The Border Collie is a breed of British herding dog of the collie type of medium size. It originates in the region of the Anglo-Scottish border, and descends from the traditional sheepdogs once found all over the British Isles.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Border Terrier",
+   "x": "The Border Terrier is a British breed of small, rough-coated terrier. It originates from the area of the Anglo-Scottish border, and shares ancestry with the Dandie Dinmont Terrier and the Bedlington Terrier from the same area.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Borzoi",
+   "x": "The Borzoi or Russian Hunting Sighthound is a Russian breed of hunting dog of the sighthound type. It was formerly used for wolf hunting; until 1936, the breed was known as the Russian Wolfhound.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Boston Terrier",
+   "x": "The Boston Terrier is a breed of dog originating in the United States of America. It was accepted in 1893 by the American Kennel Club as a non-sporting breed. The dogs are small and compact, with a short tail and erect ears.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Boxer",
+   "x": "The Boxer is a medium to large, short-haired dog breed of mastiff-type, developed in Germany. The coat is smooth and tight-fitting; colors are fawn or brindled, with or without white markings. Boxers are brachycephalic, have a square muzzle, mandibular prognathism, very strong jaws, and a powerful bite ideal for hanging on to large prey.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Brittany",
+   "x": "The Brittany Spaniel or Breton Spaniel is a French breed of gun dog of spaniel type, bred primarily for bird hunting. In the United States it may be called simply Brittany.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Brussels Griffon",
+   "x": "The Griffon Bruxellois or Brussels Griffon is a breed of toy dog, named for their city of origin of Brussels, Belgium. The Griffon Bruxellois may refer to three different breeds, the Griffon Bruxellois, the Griffon Belge and the Petit Brabançon.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bull Terrier",
+   "x": "The Bull Terrier is a breed of dog in the terrier family. There is also a miniature version of this breed, the Miniature Bull Terrier. This breed originates in England, where the bull and terrier breeds were originally bred for vermin control and bloodsports.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bulldog",
+   "x": "The Bulldog is a British breed of dog of mastiff type. It may also be known as the English Bulldog or British Bulldog. It is a stocky, muscular dog of medium size, with a large head, thick folds of skin around the face and shoulders and a relatively flat face with a protruding lower jaw.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Bullmastiff",
+   "x": "The Bullmastiff is an English breed of dog of mastiff type and large size, with a solid build and a short muzzle. It was developed as a guard dog in the nineteenth century by cross-breeding the English Mastiff with the now-extinct Old English Bulldog.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Cairn Terrier",
+   "x": "The Cairn Terrier is a terrier breed originating in the Scottish Highlands and recognised as one of Scotland's earliest working dogs.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Canaan Dog",
+   "x": "The Canaan Dog is a dog breed developed in the early 20th century from semiwild pariah dogs that were the descendants of animals present in the region since biblical times. It is the national dog of Israel and can be found in Israel, Jordan, Lebanon, Palestine, and the Sinai Peninsula.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Cane Corso",
+   "x": "The Cane Corso is an Italian breed of mastiff. It is usually kept as a companion dog or guard dog; it may also be used to protect livestock. In the past it was used both for hunting large game and for herding cattle.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Carolina Dog",
+   "x": "The Carolina dog, also known as a yellow dog, yaller dog, American dingo, or Dixie dingo, is a breed of medium-sized dog occasionally found feral in the Southeastern United States, especially in isolated stretches of longleaf pines and cypress swamps.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Cavalier King Charles Spaniel",
+   "x": "The Cavalier King Charles Spaniel is a British breed of toy dog of spaniel type. Four colours are recognised: Blenheim, tricolour, black and tan, and ruby; the coat is smooth and silky. The lifespan is usually between eight and twelve years.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Chesapeake Bay Retriever",
+   "x": "The Chesapeake Bay Retriever is a large breed of dog belonging to the retriever, gundog, and sporting breed groups. The breed was developed in the United States Chesapeake Bay area during the 19th century.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Chihuahua",
+   "x": "The Chihuahua or Chihuahueño is a Mexican breed of toy dog and the smallest recognized dog breed in the world. It is primarily kept as a companion animal and is characterized by its compact size, large erect ears, and rounded skull.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Chinese Crested Dog",
+   "x": "The Chinese Crested Dog is a hairless breed of dog. Like most hairless dog breeds, the Chinese Crested Dog comes in two varieties, without hair and with hair, which can be born in the same litter: the hairless and the powderpuff.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Chow Chow",
+   "x": "The Chow Chow is a spitz-type of dog breed originally from Northern China. The Chow Chow is a sturdily built dog, square in profile, with a broad skull and small, triangular, erect ears with rounded tips.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Cocker Spaniel",
+   "x": "Cocker Spaniels are dogs belonging to two breeds of the spaniel dog type: the American Cocker Spaniel and the English Cocker Spaniel. Both are commonly called Cocker Spaniel in their countries of origin.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Collie",
+   "x": "Collies form a distinctive type of herding dogs, including many related landraces and standardized breeds. The type originated in Scotland and Northern England. Collies are medium-sized, fairly lightly-built dogs, with pointed snouts.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Dachshund",
+   "x": "The Dachshund, also known as the Dackel or Teckel, is a German breed of short-legged, long-bodied dog of hound type. It may be smooth-haired, wire-haired, or long-haired, in various colors.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Dalmatian",
+   "x": "The Dalmatian is a breed of dog with a white coat marked with dark-coloured spots. Originally bred as a hunting dog, it was also used as a carriage dog by firefighters in the days of horse-drawn firehouse carriages.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Doberman Pinscher",
+   "x": "The Dobermann is a German breed of working dog of pinscher type. In Canada and the United States it is known as the Doberman Pinscher. It was originally bred in Thuringia in about 1890 by Louis Dobermann, a tax collector.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Dogo Argentino",
+   "x": "The Dogo Argentino is an Argentine breed of large dog of mastiff type. It was bred in the early twentieth century in Córdoba in central Argentina, primarily for hunting large game such as peccaries, wild boar, and pumas.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the English Setter",
+   "x": "The English Setter is a medium-size breed of dog. It is part of the setter group, which includes the red Irish Setters, Irish Red and White Setters, and black-and-tan Gordon Setters. The mainly white coat has long silky fringes on the back of the legs, under the belly and on the tail.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the English Springer Spaniel",
+   "x": "The English Springer Spaniel is a breed of gun dog in the Spaniel group traditionally used for flushing and retrieving game. They are descended from the Norfolk or Shropshire Spaniels of the mid-19th century; the breed has diverged into separate show and working lines.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Finnish Spitz",
+   "x": "The Finnish Spitz is a breed of dog originating in Finland. The breed was originally trained to hunt all types of game from squirrels and other rodents to bears. It is a \"bark pointer\", indicating the position of game by barking, and drawing the game animal's attention to itself, allowing an easier approach for the hunter.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the French Bulldog",
+   "x": "The French Bulldog is a French breed of companion dog or toy dog. It appeared in Paris in the mid-nineteenth century, apparently the result of cross-breeding of Toy Bulldogs imported from England and local Parisian ratters.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the German Shepherd",
+   "x": "The German Shepherd, also known in Britain as an Alsatian, is a German breed of working dog of medium to large size. It is characterized by its intelligent and obedient nature.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Giant Schnauzer",
+   "x": "The Giant Schnauzer or Riesenschnauzer is a German breed of dog of Schnauzer type. It is larger than the other two Schnauzer breeds, the Standard Schnauzer and the Miniature Schnauzer.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Golden Retriever",
+   "x": "The Golden Retriever is a British breed of retriever dog of medium-large size. It is characterised by a gentle and affectionate nature and a striking golden coat. It is a working dog, and registration is subject to successful completion of a working trial.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Gordon Setter",
+   "x": "The Gordon Setter is a Scottish large breed of dog, a member of the setter family that also includes both the better-known Irish Setter and the English Setter. Setter breeds are classified as members of either the Sporting or Gundog Group depending on the national kennel club or council.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Great Dane",
+   "x": "The Great Dane is a large German dog breed of the mastiff-sighthound types which is descended from hunting dogs of the Middle Ages that were used to hunt bear, boar, and deer. They were also used as guard dogs of German nobility.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Great Pyrenees",
+   "x": "The Pyrenean Mountain Dog is a French breed of livestock guardian dog. In France, it is commonly called the Patou. It is known as the Great Pyrenees in the US.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Greyhound",
+   "x": "The Greyhound is a breed of dog and a sighthound. It is an ancient breed historically developed for hunting game by sight and speed, and has later been used in organised coursing and greyhound racing.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Havanese dog",
+   "x": "The Havanese, a bichon-type dog, is the national dog of Cuba, developed from the now extinct Blanquito de la Habana. The Blanquito descended from the also now-extinct Bichón Tenerife. It is believed that the Blanquito was eventually cross-bred with other bichon types, including the poodle, to create what is now known as the Havanese.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Icelandic Sheepdog",
+   "x": "The Icelandic Sheepdog, is an Icelandic breed of dog of Nordic Spitz type. It derives from dogs brought to Iceland by Viking settlers in the ninth century; it is both similar and closely related to the Buhund of Norway and the Vallhund and Norrbottenpets of Sweden, which derive from the same ancestral stock.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Irish Setter",
+   "x": "The Irish Setter is a setter, a breed of gundog, and family dog originating in Ireland. The term Irish Setter is commonly used to encompass the show-bred dog recognised by the American Kennel Club as well as the field-bred Red Setter recognised by the Field Dog Stud Book.",
    "src": "wiki"
   }
  ]

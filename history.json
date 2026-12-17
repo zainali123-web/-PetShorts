@@ -1,1 +1,63 @@
-{}
+{
+ "runs": 1,
+ "fact_last_used": {
+  "dog:Meet the Bullmastiff": 1,
+  "cat:Meet the Pixie-bob": 1,
+  "dog:Meet the Great Dane": 1,
+  "cat:Meet the Siamese cat": 1,
+  "dog:Meet the Doberman Pinscher": 1,
+  "cat:Meet the Scottish Fold": 1,
+  "cat:Meet the Khao Manee": 1,
+  "dog:The barkless dog": 1,
+  "dog:Sweaty paws": 1,
+  "cat:The mystery of purring": 1,
+  "cat:Meet the Selkirk Rex": 1,
+  "dog:Meet the Golden Retriever": 1,
+  "dog:A nose for everything": 1,
+  "cat:Meet the Singapura cat": 1
+ },
+ "titles": [
+  "Only Your Brain Can Solve These Cat & Dog Illusions"
+ ],
+ "used_clips": [
+  10002414,
+  19709088,
+  5677387,
+  18877629,
+  5666729,
+  36095636,
+  6344505,
+  31952416,
+  6543602,
+  34689567,
+  6314343,
+  18047800,
+  6000618,
+  17150913,
+  13925477,
+  15024233,
+  6399907,
+  27875222,
+  10944870,
+  8434051,
+  32078173,
+  38667529,
+  6864589,
+  6864372,
+  28180431,
+  25402121,
+  15160416,
+  29085784,
+  39619399,
+  37147294,
+  11490012,
+  28850337
+ ],
+ "uploads": [
+  {
+   "id": "kUEvWMLxDhE",
+   "title": "Only Your Brain Can Solve These Cat & Dog Illusions",
+   "publishAt": "2026-12-17T20:00:00.000Z"
+  }
+ ]
+}
