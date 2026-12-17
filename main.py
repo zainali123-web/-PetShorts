@@ -263,6 +263,14 @@ def main():
     log(f"Fact bank size: {n_facts}")
     summary.append(f"- Fact bank: {n_facts} facts")
 
+    if not TEST:
+        slot_iso, slot_dt = next_publish_utc()
+        if any(u.get("publishAt") == slot_iso for u in hist["uploads"]):
+            msg = f"A video is already scheduled for {slot_dt:%Y-%m-%d %H:%M %Z}. Skipping to avoid a duplicate."
+            log(msg)
+            write_summary(summary + ["- " + msg])
+            return
+
     script, passed = None, False
     for attempt in range(1, 4):
         cand = build_script(rng, hist)
