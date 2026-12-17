@@ -1,0 +1,402 @@
+{
+ "done": [
+  "cat|Abyssinian cat",
+  "cat|American Bobtail",
+  "cat|American Curl",
+  "cat|American Shorthair",
+  "cat|American Wirehair",
+  "cat|Balinese cat",
+  "cat|Bengal cat",
+  "cat|Birman",
+  "cat|Black cat",
+  "cat|Bombay cat",
+  "cat|British Shorthair",
+  "cat|Burmese cat",
+  "cat|Calico cat",
+  "cat|Cat anatomy",
+  "cat|Cat senses",
+  "cat|Chartreux",
+  "cat|Colorpoint Shorthair",
+  "cat|Cornish Rex",
+  "cat|Cymric cat",
+  "cat|Devon Rex",
+  "cat|Domestic short-haired cat",
+  "cat|Egyptian Mau",
+  "cat|Exotic Shorthair",
+  "cat|Havana Brown",
+  "cat|Himalayan cat",
+  "cat|Japanese Bobtail",
+  "cat|Javanese cat",
+  "cat|Khao Manee",
+  "cat|Korat",
+  "cat|Kurilian Bobtail",
+  "cat|LaPerm",
+  "cat|Maine Coon",
+  "cat|Manx cat",
+  "cat|Munchkin cat",
+  "cat|Nebelung",
+  "cat|Norwegian Forest cat",
+  "cat|Ocicat",
+  "cat|Oriental Shorthair",
+  "cat|Persian cat",
+  "cat|Peterbald",
+  "cat|Pixie-bob",
+  "cat|Ragamuffin cat",
+  "cat|Ragdoll",
+  "cat|Russian Blue",
+  "cat|Savannah cat",
+  "cat|Scottish Fold",
+  "cat|Selkirk Rex",
+  "cat|Siamese cat",
+  "cat|Siberian cat",
+  "cat|Singapura cat",
+  "cat|Snowshoe cat",
+  "cat|Somali cat",
+  "cat|Sphynx cat",
+  "cat|Tabby cat",
+  "cat|Tonkinese cat",
+  "cat|Tortoiseshell cat",
+  "cat|Toyger",
+  "cat|Turkish Angora",
+  "cat|Turkish Van",
+  "dog|Affenpinscher"
+ ],
+ "facts": [
+  {
+   "s": "cat",
+   "t": "Meet the Abyssinian cat",
+   "x": "The Abyssinian, colloquially known as the Aby, is a standardised breed of cat with a distinctive \"ticked\" tabby coat, in which individual agouti hairs are banded with different colours. The breed's distinctive appearance, seeming long, lean and finely coloured compared to other cats, has been analogised to that of human fashion models.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the American Bobtail",
+   "x": "The American Bobtail is an uncommon breed of domestic cat which was developed in the late 1960s. It is most notable for its stubby \"bobbed\" tail about one-third to one-half the length of a normal cat's tail.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the American Curl",
+   "x": "The American Curl is a cat characterised by its unusual ears, which curl back from the face toward the center of the back of the skull. The breed originated in Lakewood, California, due to a spontaneous mutation.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the American Shorthair",
+   "x": "The American Shorthair is a breed of domestic cat believed to be descended from European cats brought to North America by early settlers to protect valuable cargo from mice and rats.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the American Wirehair",
+   "x": "The American Wirehair is a breed of domestic cat originating in upstate New York, which is characterized by its wiry fur and crinkly whiskers caused by a genetic mutation. As of 2017, though the breed is well-known, it is ranked as the rarest of the 41 Cat Fanciers' Association breeds.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Balinese cat",
+   "x": "The Balinese is a long-haired breed of domestic cat with Siamese-style point coloration and sapphire-blue eyes. The Balinese is also known as the purebred long-haired Siamese since it originated as a natural mutation of that breed and hence is essentially the same cat but with a medium-length silky coat and a distinctively plumed tail.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Bengal cat",
+   "x": "The Bengal cat is a breed of hybrid cat created from crossbreeding an Asian leopard cat to domestic cats, especially the spotted tabby Egyptian Mau. Bengals have varying appearances. Their tabby coats range from domestic spots to hybrid rosettes, arrowhead markings, and marbling.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Birman",
+   "x": "The Birman, also called the \"Sacred Cat of Burma\", is a domestic cat breed. The Birman is a long-haired, colour-pointed cat distinguished by a silky coat, deep blue eyes, and contrasting white \"gloves\" on each paw.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Bombay cat",
+   "x": "The Bombay cat is a short-haired breed of domestic cat. Bombays are glossy solid black cats with a muscular build, and have characteristic large bright copper-golden eyes. The breed is named after the Indian city of Bombay, referring to the habitat of the Indian black leopard.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the British Shorthair",
+   "x": "The British Shorthair is the pedigree version of the landrace of British domestic cat, with a distinctively stocky body, thick coat, and broad face. The most familiar colour variant is the \"British Blue\", with a solid grey-blue coat, copper-coloured eyes, and a medium-sized tail.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Burmese cat",
+   "x": "The Burmese cat is a pedigreed breed of domestic cat, originating in Burma, believed to have its roots near the Thai–Burma border, and developed by selective breeding in the United States and Britain.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Chartreux",
+   "x": "The Chartreux is a rare breed of cat from France, and is recognised by a number of registries around the world. The Chartreux is large and muscular with relatively short, fine-boned limbs, and very fast reflexes.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Colorpoint Shorthair",
+   "x": "The Colorpoint Shorthair or Colourpoint Shorthair is a variety of Siamese cat. The only major registries to recognize them are the Cat Fanciers' Association and the World Cat Federation. This breed was established from breeding American Shorthairs with the Siamese to produce different point colors, beyond the four standard Siamese colors.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Cymric cat",
+   "x": "The Cymric is a Canadian cat breed. Some cat registries consider the Cymric a semi-long-haired variety of the Manx breed, rather than a separate breed. Except for the length of fur, in all other respects, the two varieties are the same, and kittens of either sort may appear in the same litter.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Devon Rex",
+   "x": "The Devon Rex is a tall-eared, short-haired breed of cat that emerged in England during the late 1950s. The breed is known for its atypical appearance, with an oddly shaped head, large eyes, and the short and wavy coat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Egyptian Mau",
+   "x": "The Egyptian Mau is a small to medium-sized, short to medium-haired rare standardised cat breed. It bears a solid or spotted tabby coat pattern, which makes the Mau unusual as it is one of the few naturally spotted tabby breeds of domesticated cat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Exotic Shorthair",
+   "x": "The Exotic Shorthair is a breed of cat developed as a short-haired version of the Persian. The Exotic is similar to the Persian in appearance with the exception of the short dense coat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Havana Brown",
+   "x": "The Havana Brown is a pedigreed domestic cat breed with a solid chocolate short-haired coat. The breed resulted from a planned breeding between chocolate-carrying Siamese and domestic shorthair black cats, by a group of British cat fanciers in the 1950s.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Himalayan cat",
+   "x": "The Himalayan is a breed or sub-breed of long-haired cat similar in type to the Persian, with the exception of its blue eyes and its point colouration, which were derived from crossing the Persian with the Siamese.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Japanese Bobtail",
+   "x": "The Japanese Bobtail is a breed of domestic cat with an unusual bobtail more closely resembling the tail of a rabbit than that of other cats. The breed was first developed in Japan, and registered officially in the 1960s.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Javanese cat",
+   "x": "The Javanese, also known as the Colorpoint Longhair in some registries, is a variety of purebred domestic cat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Khao Manee",
+   "x": "The Khao Manee cat, or Khao Plort, also known as the Diamond Eye cat, is a rare, natural breed of domestic cat originating in Thailand, which has an ancient ancestry tracing back hundreds of years. They are mentioned in the Tamra Maew.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Korat",
+   "x": "The Korat cat is a silver-tipped blue-grey, short-haired breed of domestic cat with a small to medium build and a low percentage of body fat. Its body is semi-cobby, and unusually heavy for its size.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Kurilian Bobtail",
+   "x": "The Kurilian Bobtail is a cat breed originating from the Kuril Islands, as well as Sakhalin Island and the Kamchatka peninsula of Russia. Short- or long-haired, it has a semi-cobby body type and a distinct short, fluffy tail.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Maine Coon",
+   "x": "The Maine Coon is a large domesticated cat breed. The breed is selectively bred from one of the oldest landraces in North America, and is pedigreed in all major cat registries worldwide. It originated in the U.S. state of Maine, where it is the official state cat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Manx cat",
+   "x": "The Manx cat is a breed of domestic cat originating on the Isle of Man, with a mutation that shortens the tail. Many Manx have a small stub of a tail, but Manx cats are best known as being entirely tailless; this is the most distinguishing characteristic of the breed, along with elongated hind legs and a rounded head.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Munchkin cat",
+   "x": "The Munchkin is a breed of cat characterized by its very short legs, which are caused by a genetic mutation. The Munchkin is considered to be the original breed of dwarf cat, the breeding of which is prohibited in several countries and states, due to concerns for the animals' welfare.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Nebelung",
+   "x": "The Nebelung is a pedigree breed of domestic cat. Nebelungs have long bodies, wide-set green eyes, long and dense solid blue-coloured fur, and mild dispositions. The Nebelung was developed to resemble the early blue-grey cats imported from Russia in the late 19th and early 20th centuries, combined with a semi-long coat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Norwegian Forest cat",
+   "x": "The Norwegian Forest Cat is a pedigreed breed of domestic cat originating in Northern Europe. This landrace breed is adapted to a very cold climate, with a top coat of long, glossy hair and a woolly undercoat for insulation.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Ocicat",
+   "x": "The Ocicat is an all-domestic breed of domestic cat which resembles a wild cat but has no wild DNA in its gene pool. It has a spotted tabby coat, and is named for its resemblance to the ocelot. The breed was established by crossbreeding the Siamese and Abyssinian, and later on American Shorthair would be added.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Oriental Shorthair",
+   "x": "The Oriental Shorthair is a breed of domestic cat that is developed from and closely related to the Siamese cat. It maintains the modern Siamese head and body type but appears in a wide range of coat colours and patterns.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Persian cat",
+   "x": "The Persian cat, also known as the Persian Longhair or simply Persian, is a long-haired traditional breed of cat characterised by a round face and petite, but not flat and not smashed in, muzzle.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Peterbald",
+   "x": "The Peterbald is a hairless cat breed of Russian origin. Petersburg in 1994 from an experimental cross of a Don Sphynx and an Oriental Shorthair. They have an Oriental build with a dominant hair-losing gene.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Pixie-bob",
+   "x": "Pixie-bob is a pedigreed breed of domestic cat. The breed was originally claimed to contain bobcat admixture. However, it is generally regarded as pure domestic stock based upon historical DNA testing reportedly conducted in 1996, although the underlying methodology and primary data do not appear to be publicly available.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Ragamuffin cat",
+   "x": "The Ragamuffin is a breed of domestic cat. It was once considered to be a variant of the Ragdoll cat but was established as a separate breed in 1994. Ragamuffins are notable for their friendly personalities and thick fur.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Russian Blue",
+   "x": "The Russian Blue cat, commonly known as the Russian Blue, is a pedigreed cat breed characterised by a solid blue coat that has been the breed’s defining feature for over a century. The Russian Blue breed is accepted for registry and holds championship status with all major international cat registries.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Savannah cat",
+   "x": "The Savannah is a breed of hybrid cat developed in the late 20th century from hybridisation of a serval with a domestic cat. This hybridisation typically produces large and lean offspring, with the serval's characteristic large ears and markedly black spotted coats.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Scottish Fold",
+   "x": "The Scottish Fold is a breed of domestic cat characterised by a naturally occurring autosomal dominant mutation associated with feline osteochondrodysplasia.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Selkirk Rex",
+   "x": "The Selkirk Rex is a cat breed with curly hair that was developed in the United States in the late 1980s. The Selkirk Rex is distinct from the other Rex breeds by the thick quality of its coat, while LaPerm, Devon Rex and Cornish Rex have sparser curly coats.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Siamese cat",
+   "x": "The Siamese cat is one of the first distinctly recognised breeds of domestic cat. It is selectively bred since the end of the 19th-century from the Wichianmat landrace, one of several varieties of cats native to Thailand, and is pedigreed in all major cat fancier and breeder organisations.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Siberian cat",
+   "x": "The Siberian is a centuries-old landrace of domestic cat in Russia, and recently developed as a formal breed with standards promulgated the world over since the late-1980s. Since 2006, the breed is recognised for registry and championship status with all major cat registries.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Singapura cat",
+   "x": "The Singapura, or Kucinta in Singapore, is noted for its large eyes and ears, ticked coat, and blunt tail. The majority of breed associations consider the Singapura to be the lightest and shortest pedigreed breed of cat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Snowshoe cat",
+   "x": "The Snowshoe is a rare breed of domestic cat originating in the United States of America in the 1960s. Its short-haired coat has a bicolour colourpoint pattern. The breed takes its name from the characteristic white feet forming the white shoe pattern.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Somali cat",
+   "x": "The Somali cat is a pedigree breed of domestic cat descended from the Abyssinian cat. Due to inheriting two copies of the recessive gene for long hair, they have a characteristic luscious coat.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Sphynx cat",
+   "x": "The Sphynx cat also known as the Canadian Sphynx, is a breed of cat known for its lack of fur. Hairlessness in cats is a naturally occurring genetic mutation, and the Sphynx was developed through selective breeding of these animals, starting in the 1960s.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Tonkinese cat",
+   "x": "Tonkinese is a domestic cat breed produced by crossbreeding between the Siamese and Burmese. Members of the breed are distinguished by a pointed coat pattern in a variety of colors.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Toyger",
+   "x": "The toyger is a breed of domestic cat, the result of breeding domestic short-haired tabbies to make them resemble a \"toy tiger\", as its striped coat is reminiscent of the tiger's. The breed's originator, Judy Sugden, has stated that the breed was developed in order to inspire people to care about the conservation of tigers in the wild.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Turkish Angora",
+   "x": "The Turkish Angora is a breed of domestic cat. Turkish Angoras are one of the ancient, natural breeds of cat, having originated in central Anatolia. The breed has been documented as early as the 17th century.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Turkish Van",
+   "x": "The Turkish Van is a semi-long-haired, standardised breed of domestic cat, which was developed during the 1950s in the United Kingdom from a selection of cats obtained from various cities of modern-day Turkey, especially southeast Turkey.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Calico cat",
+   "x": "A calico cat is a domestic cat of any breed with a tricolor coat of black-based and red-based pigments with white. Outside of North American English, this coat pattern is called tricolor or tortoiseshell and white.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Tortoiseshell cat",
+   "x": "Tortoiseshell is a coat colouration in domestic cats named for its similarity to tortoiseshell pattern. The coats of tortoiseshell cats, or torties for short, are two colours other than white in an asymmetrical distribution, either closely mixed or in larger patches.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Black cat",
+   "x": "A black cat is a domestic cat with black fur. They may be a specific breed, or a common domestic cat of no particular breed. Most black cats have golden irises due to their high melanin pigment content.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Domestic short-haired cat",
+   "x": "A moggy is any cat which has not been intentionally bred. Moggies lack a consistent appearance unlike purebred cats that are selectively bred for appearance conforming to a standard. In contexts where cats need to be registered—such as in veterinary practices or shelters—moggies may be called domestic short-haired or domestic long-haired cats, depending on coat length .",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Cat senses",
+   "x": "Cat senses are adaptations that allow cats to be highly efficient predators. Cats are good at detecting movement in low light, have an acute sense of hearing and smell, and their sense of touch is enhanced by long whiskers that protrude from their heads and bodies.",
+   "src": "wiki"
+  },
+  {
+   "s": "cat",
+   "t": "Meet the Cat anatomy",
+   "x": "Cat anatomy comprises the anatomical studies of the visible parts of the body of a domestic cat, which are similar to those of other members of the genus Felis.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Affenpinscher",
+   "x": "The Affenpinscher is a German breed of small toy dog of Pinscher type. It was formerly kept as a farm or stable dog to catch mice and rats; in the twenty-first century it is commonly kept as a companion animal.",
+   "src": "wiki"
+  }
+ ]
+}
