@@ -57,9 +57,24 @@ def load_facts():
                     facts.append({"s": s, "t": f.get("title") or "Did you know?", "x": f["text"]})
         except Exception as e:
             print("facts_extra.json ignored:", e)
+    p2 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "facts_online.json")
+    if os.path.exists(p2):
+        try:
+            for f in json.load(open(p2, encoding="utf-8")).get("facts", []):
+                if f.get("s") in ("cat", "dog") and f.get("x"):
+                    facts.append(dict(f))
+        except Exception as e:
+            print("facts_online.json ignored:", e)
+    seen = set()
+    out = []
     for f in facts:
         f["id"] = f"{f['s']}:{f['t']}"
-    return facts
+        if f["id"] in seen:
+            continue
+        seen.add(f["id"])
+        f.setdefault("src", "")
+        out.append(f)
+    return out
 
 
 # ---------------------------------------------------------------- illusions

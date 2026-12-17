@@ -13,6 +13,7 @@ import illusions as I
 import llm
 import media as M
 import review as R
+import wiki_facts as W
 
 TEST = os.getenv("TEST_MODE") == "1"
 FAKE = os.getenv("FAKE_MEDIA") == "1"
@@ -107,7 +108,7 @@ def make_chapter(rng, n, kind, fact, pick, final=False):
     a = f"{pick('rev', C.REVEALS)} {pick(kind + 'a', ill['a']).format(**fill)} {pick(kind + 'e', ill['e'])}"
     fact_txt = f"{pick('fl' + fact['s'], C.FACT_LEADS[fact['s']])} {fact['x']}"
     return {"n": n, "kind": kind, "params": params, "q": q, "a": a, "fact_id": fact["id"], "subject": fact["s"],
-            "fact_title": fact["t"], "fact": fact_txt, "remind": False, "transition": pick("tr", C.TRANSITIONS),
+            "fact_title": fact["t"], "src": fact.get("src", ""), "fact": fact_txt, "remind": False, "transition": pick("tr", C.TRANSITIONS),
             "label": ill["label"].format(**fill), "card": ill["card"]}
 
 
@@ -147,7 +148,9 @@ def make_meta(rng, hist, script, chapter_times):
             "\n\nCan you beat the illusions? Tell us your score in the comments!\n\n"
             "If you enjoy brain teasers and cute pets, subscribe for new videos.\n\n"
             "Stock footage: Pexels (pexels.com). Narration uses a synthetic (computer-generated) voice. "
-            f"The illusion graphics are created by the channel.\n\n{C.HASHTAGS}")
+            f"The illusion graphics are created by the channel."
+            + ("\nBreed information adapted from Wikipedia (CC BY-SA 4.0): https://en.wikipedia.org" if any(c.get("src") == "wiki" for c in script["chapters"]) else "")
+            + f"\n\n{C.HASHTAGS}")
     if TEST:
         title = "[TEST] " + title
     return title, desc
@@ -250,6 +253,15 @@ def main():
     rng = random.Random()
     hist = load_hist()
     summary = ["## Daily video report"]
+    if not FAKE:
+        try:
+            added, total_online = W.refresh()
+            log(f"Wikipedia facts: {added} new, {total_online} in bank")
+        except Exception as e:
+            log("Wikipedia refresh skipped:", str(e)[:120])
+    n_facts = len(C.load_facts())
+    log(f"Fact bank size: {n_facts}")
+    summary.append(f"- Fact bank: {n_facts} facts")
 
     script, passed = None, False
     for attempt in range(1, 4):
