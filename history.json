@@ -1,5 +1,5 @@
 {
- "runs": 1,
+ "runs": 2,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -14,10 +14,25 @@
   "cat:Meet the Selkirk Rex": 1,
   "dog:Meet the Golden Retriever": 1,
   "dog:A nose for everything": 1,
-  "cat:Meet the Singapura cat": 1
+  "cat:Meet the Singapura cat": 1,
+  "cat:Landing on their feet": 2,
+  "dog:Meet the Chesapeake Bay Retriever": 2,
+  "cat:A nose like a fingerprint": 2,
+  "dog:Meet the Shetland Sheepdog": 2,
+  "dog:Nose prints": 2,
+  "cat:Meet the Tortoiseshell cat": 2,
+  "dog:Meet the Boston Terrier": 2,
+  "cat:Meet the Maine Coon": 2,
+  "cat:Meet the Munchkin cat": 2,
+  "dog:Meet the Gordon Setter": 2,
+  "dog:Meet the Giant Schnauzer": 2,
+  "cat:Meet the Burmese cat": 2,
+  "dog:Meet the Rhodesian Ridgeback": 2,
+  "cat:The third eyelid": 2
  },
  "titles": [
-  "Only Your Brain Can Solve These Cat & Dog Illusions"
+  "Only Your Brain Can Solve These Cat & Dog Illusions",
+  "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts"
  ],
  "used_clips": [
   10002414,
@@ -51,13 +66,50 @@
   39619399,
   37147294,
   11490012,
-  28850337
+  28850337,
+  29448609,
+  30973235,
+  38402457,
+  31568754,
+  7683151,
+  6568511,
+  37410078,
+  6865228,
+  39717859,
+  8498453,
+  35040253,
+  6131492,
+  13254429,
+  6864990,
+  20303880,
+  7682694,
+  7593611,
+  3926871,
+  15024231,
+  5345981,
+  35199741,
+  7682691,
+  28841567,
+  35208536,
+  33862689,
+  6016147,
+  16436887,
+  3078386,
+  6536876,
+  31902750,
+  14698163,
+  34508548
  ],
  "uploads": [
   {
    "id": "kUEvWMLxDhE",
    "title": "Only Your Brain Can Solve These Cat & Dog Illusions",
    "publishAt": "2026-12-17T20:00:00.000Z"
+  },
+  {
+   "id": "pF_Jhz4Fsvg",
+   "title": "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
+   "publishAt": "2026-12-18T20:00:00.000Z"
   }
  ]
 }

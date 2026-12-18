@@ -158,18 +158,22 @@
   "dog|Samoyed (dog)",
   "dog|Schipperke",
   "dog|Scottish Terrier",
+  "dog|Search and rescue dog",
+  "dog|Service dog",
   "dog|Shar Pei",
   "dog|Shetland Sheepdog",
   "dog|Shiba Inu",
   "dog|Shih Tzu",
   "dog|Siberian Husky",
   "dog|Silky Terrier",
+  "dog|Sled dog",
   "dog|Sloughi",
   "dog|Soft-coated Wheaten Terrier",
   "dog|Spinone Italiano",
   "dog|Staffordshire Bull Terrier",
   "dog|Swedish Vallhund",
   "dog|Thai Ridgeback",
+  "dog|Therapy dog",
   "dog|Tibetan Mastiff",
   "dog|Tibetan Spaniel",
   "dog|Tibetan Terrier",
@@ -1188,6 +1192,24 @@
    "s": "dog",
    "t": "Meet the Yorkshire Terrier",
    "x": "The Yorkshire Terrier, also known as a Yorkie, is a British breed of toy dog of terrier type. It is among the smallest of the terriers and indeed of all dog breeds, with a weight of no more than 3.2 kg.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Service dog",
+   "x": "An assistance dog is a dog that receives specialized training to aid an individual with a disability by helping with everyday tasks. Many countries do not legally recognize assistance dogs.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Therapy dog",
+   "x": "A therapy dog is a dog that is trained to provide affection, comfort and support to people, often in settings such as hospitals, retirement homes, nursing homes, schools, libraries, hospices, or disaster areas.",
+   "src": "wiki"
+  },
+  {
+   "s": "dog",
+   "t": "Meet the Search and rescue dog",
+   "x": "A search-and-rescue dog is a dog trained to respond to crime scenes, accidents, missing persons events, as well as natural or man-made disasters.",
    "src": "wiki"
   }
  ]
