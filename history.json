@@ -1,5 +1,5 @@
 {
- "runs": 2,
+ "runs": 3,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -28,11 +28,26 @@
   "dog:Meet the Giant Schnauzer": 2,
   "cat:Meet the Burmese cat": 2,
   "dog:Meet the Rhodesian Ridgeback": 2,
-  "cat:The third eyelid": 2
+  "cat:The third eyelid": 2,
+  "dog:Meet the Bloodhound": 3,
+  "cat:Meet the Calico cat": 3,
+  "cat:Meet the Bombay cat": 3,
+  "dog:Meet the Puli": 3,
+  "cat:Meet the Birman": 3,
+  "dog:How dogs see color": 3,
+  "dog:Meet the Wire Fox Terrier": 3,
+  "cat:Meet the Turkish Van": 3,
+  "dog:Contagious yawns": 3,
+  "cat:Meet the Havana Brown": 3,
+  "dog:Meet the Mastiff": 3,
+  "cat:Meet the Cymric cat": 3,
+  "dog:Meet the Kuvasz": 3,
+  "cat:Meet the Ragamuffin cat": 3
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
-  "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts"
+  "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
+  "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)"
  ],
  "used_clips": [
   10002414,
@@ -98,7 +113,39 @@
   6536876,
   31902750,
   14698163,
-  34508548
+  34508548,
+  41597994,
+  7613175,
+  6825836,
+  6825139,
+  4095417,
+  15852458,
+  36036676,
+  38395673,
+  5729482,
+  7682707,
+  3869115,
+  10407809,
+  853747,
+  5998001,
+  28829624,
+  40607770,
+  29377352,
+  6864868,
+  35289404,
+  7198129,
+  33802538,
+  28715072,
+  16496717,
+  37207537,
+  39644062,
+  29758648,
+  12029012,
+  37846969,
+  7081341,
+  10436522,
+  10002416,
+  37096998
  ],
  "uploads": [
   {
@@ -110,6 +157,11 @@
    "id": "pF_Jhz4Fsvg",
    "title": "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
    "publishAt": "2026-12-18T20:00:00.000Z"
+  },
+  {
+   "id": "HaiI2zczBGs",
+   "title": "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
+   "publishAt": "2026-12-19T20:00:00.000Z"
   }
  ]
 }
