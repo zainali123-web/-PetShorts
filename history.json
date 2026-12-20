@@ -1,5 +1,5 @@
 {
- "runs": 3,
+ "runs": 4,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -42,12 +42,27 @@
   "dog:Meet the Mastiff": 3,
   "cat:Meet the Cymric cat": 3,
   "dog:Meet the Kuvasz": 3,
-  "cat:Meet the Ragamuffin cat": 3
+  "cat:Meet the Ragamuffin cat": 3,
+  "cat:Meet the American Shorthair": 4,
+  "dog:Meet the Cane Corso": 4,
+  "cat:Meet the Black cat": 4,
+  "dog:Meet the Keeshond": 4,
+  "dog:Meet the German Shepherd": 4,
+  "cat:More bones than you": 4,
+  "cat:Meet the Nebelung": 4,
+  "dog:Meet the Brittany": 4,
+  "dog:Meet the Dachshund": 4,
+  "cat:Meet the Domestic short-haired cat": 4,
+  "cat:Meet the Cat senses": 4,
+  "dog:Medical detectives": 4,
+  "cat:Meet the Savannah cat": 4,
+  "dog:Meet the Search and rescue dog": 4
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
   "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
-  "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)"
+  "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
+  "14 Optical Illusions With Cats & Dogs That Fool Your Eyes"
  ],
  "used_clips": [
   10002414,
@@ -145,7 +160,39 @@
   7081341,
   10436522,
   10002416,
-  37096998
+  37096998,
+  13925538,
+  30045265,
+  6864867,
+  854183,
+  35199742,
+  12363704,
+  5895726,
+  38846922,
+  29708739,
+  40160163,
+  5478757,
+  7367907,
+  15728503,
+  4039051,
+  36448197,
+  9469828,
+  26585169,
+  7515862,
+  14359074,
+  30181314,
+  40028270,
+  40028406,
+  28739122,
+  13925468,
+  32720010,
+  27875228,
+  29649941,
+  27543030,
+  7294890,
+  10748394,
+  5791548,
+  7681054
  ],
  "uploads": [
   {
@@ -162,6 +209,11 @@
    "id": "HaiI2zczBGs",
    "title": "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
    "publishAt": "2026-12-19T20:00:00.000Z"
+  },
+  {
+   "id": "XeIS0QSVZvQ",
+   "title": "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
+   "publishAt": "2026-12-20T20:00:00.000Z"
   }
  ]
 }
