@@ -1,5 +1,5 @@
 {
- "runs": 4,
+ "runs": 5,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -56,13 +56,28 @@
   "cat:Meet the Cat senses": 4,
   "dog:Medical detectives": 4,
   "cat:Meet the Savannah cat": 4,
-  "dog:Meet the Search and rescue dog": 4
+  "dog:Meet the Search and rescue dog": 4,
+  "dog:Born with closed eyes": 5,
+  "cat:Super hearing": 5,
+  "cat:Amazing jumpers": 5,
+  "dog:Meet the Papillon": 5,
+  "cat:Meet the Russian Blue": 5,
+  "dog:Spotless puppies": 5,
+  "dog:Meet the Great Pyrenees": 5,
+  "cat:Meet the Oriental Shorthair": 5,
+  "dog:Meet the Lhasa Apso": 5,
+  "cat:Meet the Devon Rex": 5,
+  "cat:Meet the American Wirehair": 5,
+  "dog:Meet the Alaskan Malamute": 5,
+  "cat:Meet the Snowshoe cat": 5,
+  "dog:Meet the Japanese Chin": 5
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
   "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
   "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
-  "14 Optical Illusions With Cats & Dogs That Fool Your Eyes"
+  "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
+  "Cats vs Dogs: Optical Illusions Quiz for Your Brain"
  ],
  "used_clips": [
   10002414,
@@ -192,7 +207,39 @@
   7294890,
   10748394,
   5791548,
-  7681054
+  7681054,
+  4112484,
+  27040096,
+  16753424,
+  28638676,
+  39644382,
+  39557190,
+  9737820,
+  34508544,
+  4725808,
+  3947395,
+  3765336,
+  34752576,
+  4836664,
+  19828344,
+  3042471,
+  34888125,
+  29788692,
+  19977382,
+  8498668,
+  12541423,
+  7144288,
+  17363299,
+  41496502,
+  6864378,
+  5081013,
+  15540587,
+  40278472,
+  19091266,
+  7141986,
+  7279145,
+  34889634,
+  11958197
  ],
  "uploads": [
   {
@@ -214,6 +261,11 @@
    "id": "XeIS0QSVZvQ",
    "title": "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
    "publishAt": "2026-12-20T20:00:00.000Z"
+  },
+  {
+   "id": "Ljgzf1b-r90",
+   "title": "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
+   "publishAt": "2026-12-22T20:00:00.000Z"
   }
  ]
 }
