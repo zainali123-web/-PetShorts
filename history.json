@@ -1,5 +1,5 @@
 {
- "runs": 5,
+ "runs": 6,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -70,14 +70,29 @@
   "cat:Meet the American Wirehair": 5,
   "dog:Meet the Alaskan Malamute": 5,
   "cat:Meet the Snowshoe cat": 5,
-  "dog:Meet the Japanese Chin": 5
+  "dog:Meet the Japanese Chin": 5,
+  "cat:Meet the American Bobtail": 6,
+  "dog:Meet the Vizsla": 6,
+  "dog:Tail wagging code": 6,
+  "cat:Meet the Egyptian Mau": 6,
+  "dog:Meet the Norwegian Elkhound": 6,
+  "cat:The slow blink": 6,
+  "dog:Meet the Rottweiler": 6,
+  "cat:Super ears": 6,
+  "cat:Meet the Manx cat": 6,
+  "dog:Meet the Beagle": 6,
+  "dog:Meet the Azawakh": 6,
+  "cat:Meet the Abyssinian cat": 6,
+  "cat:Kitten teeth": 6,
+  "dog:Meet the Australian Cattle Dog": 6
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
   "Test Your Eyes: Cat & Dog Optical Illusions + Fun Facts",
   "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
   "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
-  "Cats vs Dogs: Optical Illusions Quiz for Your Brain"
+  "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
+  "Can You Spot the Trick? Cat & Dog Brain Teasers"
  ],
  "used_clips": [
   10002414,
@@ -239,7 +254,39 @@
   7141986,
   7279145,
   34889634,
-  11958197
+  11958197,
+  40768011,
+  35235648,
+  30198820,
+  13925469,
+  7682531,
+  19887582,
+  35174438,
+  28638777,
+  41496510,
+  40278473,
+  8056026,
+  11928347,
+  7515846,
+  5666511,
+  30318269,
+  7117644,
+  6543603,
+  31985257,
+  29695122,
+  5177687,
+  34576579,
+  10659283,
+  39072339,
+  16436880,
+  10002045,
+  9026731,
+  34933408,
+  9466704,
+  7453404,
+  5720952,
+  11554278,
+  13825391
  ],
  "uploads": [
   {
@@ -266,6 +313,11 @@
    "id": "Ljgzf1b-r90",
    "title": "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
    "publishAt": "2026-12-22T20:00:00.000Z"
+  },
+  {
+   "id": "7hQCKkMHuLk",
+   "title": "Can You Spot the Trick? Cat & Dog Brain Teasers",
+   "publishAt": "2026-12-23T20:00:00.000Z"
   }
  ]
 }
