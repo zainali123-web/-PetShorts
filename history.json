@@ -1,5 +1,5 @@
 {
- "runs": 6,
+ "runs": 7,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -84,7 +84,21 @@
   "dog:Meet the Azawakh": 6,
   "cat:Meet the Abyssinian cat": 6,
   "cat:Kitten teeth": 6,
-  "dog:Meet the Australian Cattle Dog": 6
+  "dog:Meet the Australian Cattle Dog": 6,
+  "cat:Meet the Javanese cat": 7,
+  "dog:Meet the Chinese Crested Dog": 7,
+  "cat:Meet the Peterbald": 7,
+  "dog:Born swimmers": 7,
+  "dog:Meet the Newfoundland": 7,
+  "cat:Flexible shoulders": 7,
+  "cat:Meet the Balinese cat": 7,
+  "dog:Meet the Pharaoh Hound": 7,
+  "cat:Meet the Ocicat": 7,
+  "dog:Meet the Tibetan Spaniel": 7,
+  "cat:Meet the Japanese Bobtail": 7,
+  "dog:Meet the French Bulldog": 7,
+  "dog:Meet the Saluki": 7,
+  "cat:Meet the Somali cat": 7
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
@@ -92,7 +106,8 @@
   "Optical Illusions Quiz With Cute Cats & Dogs (14 Rounds)",
   "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
   "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
-  "Can You Spot the Trick? Cat & Dog Brain Teasers"
+  "Can You Spot the Trick? Cat & Dog Brain Teasers",
+  "Your Eyes Are Lying! Cat & Dog Optical Illusions"
  ],
  "used_clips": [
   10002414,
@@ -286,7 +301,39 @@
   7453404,
   5720952,
   11554278,
-  13825391
+  13825391,
+  10001040,
+  5443347,
+  13113429,
+  7680676,
+  40276753,
+  31359624,
+  19098578,
+  6869577,
+  20378106,
+  19154584,
+  4302853,
+  5473764,
+  28670283,
+  34508545,
+  6864595,
+  16276559,
+  28123265,
+  5226988,
+  6853327,
+  6543226,
+  40770820,
+  2849936,
+  8266351,
+  33638633,
+  8056267,
+  29436251,
+  852409,
+  7682703,
+  15728504,
+  20032540,
+  28178621,
+  41324399
  ],
  "uploads": [
   {
@@ -318,6 +365,11 @@
    "id": "7hQCKkMHuLk",
    "title": "Can You Spot the Trick? Cat & Dog Brain Teasers",
    "publishAt": "2026-12-23T20:00:00.000Z"
+  },
+  {
+   "id": "3XTQJ3CfHO8",
+   "title": "Your Eyes Are Lying! Cat & Dog Optical Illusions",
+   "publishAt": "2026-12-24T20:00:00.000Z"
   }
  ]
 }
