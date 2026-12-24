@@ -1,5 +1,5 @@
 {
- "runs": 7,
+ "runs": 8,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -98,7 +98,21 @@
   "cat:Meet the Japanese Bobtail": 7,
   "dog:Meet the French Bulldog": 7,
   "dog:Meet the Saluki": 7,
-  "cat:Meet the Somali cat": 7
+  "cat:Meet the Somali cat": 7,
+  "dog:Meet the Bichon Frise": 8,
+  "cat:Meet the Tonkinese cat": 8,
+  "dog:Meet the Cairn Terrier": 8,
+  "cat:A tongue like a comb": 8,
+  "cat:Meet the Exotic Shorthair": 8,
+  "dog:Meet the Whippet": 8,
+  "cat:Meet the Himalayan cat": 8,
+  "dog:Meet the Miniature Schnauzer": 8,
+  "cat:Tail talk": 8,
+  "dog:Meet the Basset Hound": 8,
+  "dog:Meet the Leonberger": 8,
+  "cat:Whiskers are sensors": 8,
+  "dog:Meet the Chow Chow": 8,
+  "cat:Meet the Toyger": 8
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
@@ -107,7 +121,8 @@
   "14 Optical Illusions With Cats & Dogs That Fool Your Eyes",
   "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
   "Can You Spot the Trick? Cat & Dog Brain Teasers",
-  "Your Eyes Are Lying! Cat & Dog Optical Illusions"
+  "Your Eyes Are Lying! Cat & Dog Optical Illusions",
+  "Can You Beat Your Brain? 14 Cat & Dog Optical Illusions"
  ],
  "used_clips": [
   10002414,
@@ -333,7 +348,39 @@
   15728504,
   20032540,
   28178621,
-  41324399
+  41324399,
+  13113430,
+  10164584,
+  40276741,
+  4211036,
+  6853194,
+  6864602,
+  4651946,
+  4411457,
+  27102333,
+  10415574,
+  8155302,
+  29695123,
+  7682695,
+  38877688,
+  3972902,
+  4774991,
+  853918,
+  27875218,
+  6864988,
+  36036675,
+  17050885,
+  28626245,
+  39633093,
+  35690960,
+  3765334,
+  41517696,
+  4393116,
+  28587405,
+  38972186,
+  12213981,
+  5228671,
+  39804541
  ],
  "uploads": [
   {
@@ -370,6 +417,11 @@
    "id": "3XTQJ3CfHO8",
    "title": "Your Eyes Are Lying! Cat & Dog Optical Illusions",
    "publishAt": "2026-12-24T20:00:00.000Z"
+  },
+  {
+   "id": "hg00uoikGZE",
+   "title": "Can You Beat Your Brain? 14 Cat & Dog Optical Illusions",
+   "publishAt": "2026-12-25T20:00:00.000Z"
   }
  ]
 }
