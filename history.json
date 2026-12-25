@@ -1,5 +1,5 @@
 {
- "runs": 8,
+ "runs": 9,
  "fact_last_used": {
   "dog:Meet the Bullmastiff": 1,
   "cat:Meet the Pixie-bob": 1,
@@ -112,7 +112,21 @@
   "dog:Meet the Leonberger": 8,
   "cat:Whiskers are sensors": 8,
   "dog:Meet the Chow Chow": 8,
-  "cat:Meet the Toyger": 8
+  "cat:Meet the Toyger": 8,
+  "dog:Meet the Collie": 9,
+  "cat:Meet the Colorpoint Shorthair": 9,
+  "dog:Meet the Affenpinscher": 9,
+  "cat:Night vision": 9,
+  "dog:Meet the American Eskimo Dog": 9,
+  "cat:Meet the Kurilian Bobtail": 9,
+  "cat:Meet the Norwegian Forest cat": 9,
+  "dog:Meet the Swedish Vallhund": 9,
+  "dog:Meet the Tibetan Terrier": 9,
+  "cat:Meet the Chartreux": 9,
+  "dog:Meet the Boxer": 9,
+  "cat:Meet the Siberian cat": 9,
+  "cat:Meet the Bengal cat": 9,
+  "dog:Meet the Schipperke": 9
  },
  "titles": [
   "Only Your Brain Can Solve These Cat & Dog Illusions",
@@ -122,7 +136,8 @@
   "Cats vs Dogs: Optical Illusions Quiz for Your Brain",
   "Can You Spot the Trick? Cat & Dog Brain Teasers",
   "Your Eyes Are Lying! Cat & Dog Optical Illusions",
-  "Can You Beat Your Brain? 14 Cat & Dog Optical Illusions"
+  "Can You Beat Your Brain? 14 Cat & Dog Optical Illusions",
+  "Only Your Brain Can Solve These Cat & Dog Illusions"
  ],
  "used_clips": [
   10002414,
@@ -380,7 +395,39 @@
   38972186,
   12213981,
   5228671,
-  39804541
+  39804541,
+  30058458,
+  4376249,
+  5782099,
+  18120626,
+  36214768,
+  37919433,
+  6131723,
+  37348488,
+  9247329,
+  15297392,
+  40271992,
+  16436890,
+  4039048,
+  6853909,
+  6853916,
+  19787248,
+  17224914,
+  4210980,
+  8056272,
+  6131725,
+  10296056,
+  3009083,
+  855266,
+  40175646,
+  9737045,
+  5557435,
+  19414361,
+  3569019,
+  4171486,
+  9632185,
+  7080115,
+  4129350
  ],
  "uploads": [
   {
@@ -422,6 +469,11 @@
    "id": "hg00uoikGZE",
    "title": "Can You Beat Your Brain? 14 Cat & Dog Optical Illusions",
    "publishAt": "2026-12-25T20:00:00.000Z"
+  },
+  {
+   "id": "74c0_z0_0I0",
+   "title": "Only Your Brain Can Solve These Cat & Dog Illusions",
+   "publishAt": "2026-12-26T20:00:00.000Z"
   }
  ]
 }
